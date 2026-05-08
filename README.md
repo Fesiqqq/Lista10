@@ -1,47 +1,43 @@
-Aqui está um modelo de README.md bem estruturado e detalhado para o seu projeto. Ele explica cada exercício, a lógica por trás dos algoritmos e como executar o código, o que é ótimo para organizar seu portfólio ou entregar o trabalho.
+# 💻 Exercícios de Lógica: Busca e Ordenação em Java
 
-🚀 Exercícios de Algoritmos: Busca e Ordenação em Java
-Este repositório contém uma série de 5 exercícios práticos desenvolvidos para consolidar os conceitos fundamentais de Estruturas de Dados e Algoritmos, focando especificamente em métodos de busca (Linear e Binária) e ordenação (Bubble Sort e Selection Sort).
+Este repositório contém uma coleção de 5 exercícios desenvolvidos para praticar algoritmos fundamentais de busca e ordenação utilizando a linguagem Java. Os desafios simulam situações do cotidiano, como sistemas de aeroportos, bibliotecas e hospitais.
 
-📌 Exercícios Incluídos
-1. Sistema de Achados e Perdidos
-Conceito: Busca Linear.
+---
 
-Descrição: Um sistema que verifica se um item (representado por um código numérico) está presente em um vetor de itens encontrados.
+## 📋 Lista de Exercícios
 
-Lógica: Percorre o vetor do início ao fim até encontrar o código ou terminar a lista.
+### 🔍 1. Achados e Perdidos (Busca Linear)
+**Objetivo:** Verificar a existência de um item em um vetor desordenado.
+- **Funcionamento:** O sistema percorre cada elemento do vetor até encontrar o código digitado ou chegar ao final.
+- **Destaque:** Implementação clássica de busca sequencial.
 
-2. Biblioteca Digital
-Conceito: Busca Binária.
+### 📚 2. Biblioteca Digital (Busca Binária)
+**Objetivo:** Localizar um livro de forma eficiente em um acervo ordenado.
+- **Funcionamento:** O algoritmo divide o vetor ao meio a cada iteração, reduzindo drasticamente o tempo de busca.
+- **Destaque:** Exibe o número de comparações realizadas para encontrar o item.
 
-Descrição: Localiza o ID de um livro em um acervo previamente ordenado.
+### ♟️ 3. Placar do Campeonato (Bubble Sort)
+**Objetivo:** Organizar as pontuações de jogadores da menor para a maior.
+- **Funcionamento:** Compara elementos adjacentes e os troca de lugar se estiverem na ordem errada (o maior "flutua" para o final).
+- **Destaque:** O código imprime o estado do vetor após cada passagem para visualizar a ordenação.
 
-Lógica: O algoritmo divide o espaço de busca ao meio repetidamente, reduzindo drasticamente o número de comparações. O programa exibe a posição e o total de tentativas realizadas.
+### 🏥 4. Fila de Prioridade (Selection Sort)
+**Objetivo:** Reorganizar uma fila de pronto-socorro por gravidade (decrescente).
+- **Funcionamento:** Seleciona o maior valor restante no vetor e o posiciona no início da fila.
+- **Destaque:** Ordenação customizada para priorizar valores mais altos (1 a 10).
 
-3. Placar do Campeonato
-Conceito: Bubble Sort (Ordenação por Bolha).
+### 📦 5. Controle de Estoque (Ordenação + Busca)
+**Objetivo:** Organizar um depósito e permitir buscas rápidas.
+- **Funcionamento:** Primeiro, o sistema ordena os códigos dos produtos e, em seguida, habilita a busca binária.
+- **Destaque:** Demonstra a dependência da Busca Binária em relação a um conjunto de dados previamente ordenado.
 
-Descrição: Organiza as pontuações de um campeonato de xadrez em ordem crescente.
+---
 
-Destaque: O programa mostra o estado do vetor após cada "passagem" do laço principal, permitindo visualizar o maior elemento "subindo" para a última posição.
-
-4. Fila de Prioridade (Hospital)
-Conceito: Selection Sort (Ordenação por Seleção).
-
-Descrição: Organiza pacientes de um pronto-socorro com base na gravidade (1 a 10).
-
-Lógica: O algoritmo busca o maior elemento e o coloca na primeira posição disponível, repetindo o processo para gerar uma ordem decrescente (maior prioridade primeiro).
-
-5. Controle de Estoque
-Conceito: Ordenação + Busca Binária.
-
-Descrição: Um sistema completo que primeiro organiza códigos de produtos bagunçados e, em seguida, utiliza a busca binária para localizar um item específico.
-
-Regra: Demonstra que a Busca Binária só é eficiente e possível após a ordenação do conjunto de dados.
-
-🛠️ Tecnologias e Ferramentas
-Linguagem: Java 17+
-
-Entrada de Dados: java.util.Scanner
-
-Saída de Dados: Console (System.out)
+## 🛠️ Tecnologias Utilizadas
+- **Linguagem:** Java
+- **Entrada/Saída:** `java.util.Scanner`
+- **Algoritmos:**
+  - Busca Linear
+  - Busca Binária
+  - Bubble Sort
+  - Selection Sort
